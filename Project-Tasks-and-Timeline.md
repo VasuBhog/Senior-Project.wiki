@@ -54,7 +54,3 @@
 
 
 ![Effort Percentages by Task](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG "Effort Percentages by Task")
-
-
-# Effort Matrix in Image
-![Effort Matrix](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG)
