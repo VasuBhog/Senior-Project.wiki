@@ -14,6 +14,7 @@
 12. Write code to notify user of alerted object through Raspberry Pi and interface screen
 
 # Timeline:
+
 | # | Task | Start Date | End Date |
 |:---:|:-----|:----------:|:--------:|
 |1|Understand OpenCV and practice object detection using Python or web application|11/18/2019|11/22/2019|
@@ -33,3 +34,27 @@
 |M4|Create alert interface/program that trigger when object detected|01/27/2020|02/14/2020|
 |10|Detect road swaying and dangerous driving through lane detection|02/17/2020|02/28/2020|
 |M5|Impletment more desired features|02/17/2020|03/20/2020|
+
+# Effort Matrix
+
+| Number | Task | Task Lead | Est. Hours |
+|:------:|:----:|:---------:|:----------:|
+| 1 | Understand OpenCV and practice object detection using Python or web application. | Vasu | 18 |
+| 2 | Setup a camera to be connected to live feed driving data. | Chunjie | 6 |
+| 3 | Connect Camera with Raspberry Pi. | Chunjie | 5 |
+| 4 | Write program to detect objects as they move in the camera. | Chao | 16 |
+| 5 | Research methods to detect multiple objects in image, video, and live feed. | Chao| 9 |
+| 6 | Research how to train a machine learning model to detect road objects. | Vasu | 10 |
+| 7 | Write neural network code to be used to learn and recognize dangerous car conditions. | Chao | 17 |
+| 8 | Train neural network with training and validation sets of dangerous objects. | Chunjie | 12 |
+| 9 | Create an alert interface/program when object is detected. | Chunjie | 14 |
+| 10 | Detect road swaying and dangerous driving through lane detection. | Vasu| 13 |
+| 11 | Get full system to run on Raspberry Pi in a “live” environment. | Vasu| 10 |
+| 12 | Write code to notify user of alerted object through Raspberry Pi and interface screen. | Chao| 11 |
+
+
+![Effort Percentages by Task](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG "Effort Percentages by Task")
+
+
+# Effort Matrix in Image
+![Effort Matrix](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG)
