@@ -1,7 +1,7 @@
 * [Home](https://github.com/VasuBhog/Senior-Project/wiki/)
 * [Table of Content](https://github.com/VasuBhog/Senior-Project/wiki/Table-of-Contents)
 * [Project Description](https://github.com/VasuBhog/Senior-Project/wiki/Project-Description)
-* [User Stories and Design Diagrams](https://github.com/VasuBhog/Senior-Project/wiki/)
+* [User Stories and Design Diagrams](https://github.com/VasuBhog/Senior-Project/wiki/User-Stories-and-Design-Diagrams)
 * [Project Tasks and Timeline](https://github.com/VasuBhog/Senior-Project/wiki/)
 * [PPT SlideShow](https://github.com/VasuBhog/Senior-Project/wiki/)
 * [Professional Biographies](https://github.com/VasuBhog/Senior-Project/wiki/)
