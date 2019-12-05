@@ -4,6 +4,7 @@
 * [User Stories and Design Diagrams](https://github.com/VasuBhog/Senior-Project/wiki/User-Stories-and-Design-Diagrams)
 * [Project Tasks and Timeline](https://github.com/VasuBhog/Senior-Project/wiki/Project-Tasks-and-Timeline)
 * [PPT SlideShow](https://github.com/VasuBhog/Senior-Project/wiki/PPT-Slideshow)
+* [Self-Assessment Essays](https://github.com/VasuBhog/Senior-Project/wiki/Self-Assessment-Essays)
 * [Professional Biographies](https://github.com/VasuBhog/Senior-Project/wiki/Professional-Biographies)
 * [Budget](https://github.com/VasuBhog/Senior-Project/wiki/Budget)
 * [Appendix](https://github.com/VasuBhog/Senior-Project/wiki/Appendix)

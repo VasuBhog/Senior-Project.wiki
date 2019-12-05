@@ -1,40 +1,34 @@
-## Project Abstract
-### Team Members
-* [Vasu Bhog](https://github.com/VasuBhog) - bhogvu@mail.uc.edu
-* [ChaoYang Zhu](https://github.com/ChaoYang-Zhu) - zhucy@mail.uc.edu
-* [Chunjie Pan](https://github.com/PanChunjie) - pance@mail.uc.edu
+# Driver 2.0
 
-### Faculty Advisor
-* Wen-Ben Jone - jonewb@ucmail.uc.edu
+## 1. [Project Description](https://github.com/VasuBhog/Senior-Project/blob/master/project-description.md)
 
-## [Project Description](project-description.md)
-
-## User Stories and Design Diagrams
-* [User Stories](Design/User_Stories.md)
+## 2. User Stories and Design Diagrams
+* [User Stories](https://github.com/VasuBhog/Senior-Project/blob/master/Design/User_Stories.md)
 * Design Diagrams
-    * [Diagram 1](Design/Diagram1.jpeg)
-    * [Diagram 2](Design/Diagram2.jpeg)
-    * [Diagram 3](Design/Diagram3.jpeg)
-* [Description of the Diagrams](Design/Design-Descriptions.md)
+    * [Diagram 1](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram1.jpeg)
+    * [Diagram 2](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram2.jpeg)
+    * [Diagram 3](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram3.jpeg)
+* [Description of the Diagrams](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Design-Descriptions.md)
 
-## Project Tasks and Timeline
-* [Task List](Tasklist.md)
-* [Timeline](Timeline.md)
-* [Effort Matrix](Effort_Matrix.PNG)
+## 3. Project Tasks and Timeline
+* [Task List](https://github.com/VasuBhog/Senior-Project/blob/master/Tasklist.md)
+* [Timeline](https://github.com/VasuBhog/Senior-Project/blob/master/Timeline.md)
+* Effort Matrix
+![Effort Percentages by Task](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG "Effort Percentages by Task")
 
-## [PPT Slideshow](Driver2_0.pptx)
+## 4. [PPT Slideshow](https://github.com/VasuBhog/Senior-Project/blob/master/Driver2_0.pptx)
 
-## Self-Assessment Essays
-* [Vasu Bhog](Individual%20Capstone%20Assessment/Vasu_Bhog%20Self-Assessment.pdf)
-* [ChaoYang Zhu](Individual%20Capstone%20Assessment/ChaoYang_Zhu.pdf)
-* [Chunjie Pan](Individual%20Capstone%20Assessment/Chunjie_Pan%20Self-Assessment.pdf)
+## 5. Self-Assessment Essays
+* [Vasu Bhog](https://github.com/VasuBhog/Senior-Project/blob/master/Individual%20Capstone%20Assessment/Vasu_Bhog%20Self-Assessment.pdf)
+* [ChaoYang Zhu](https://github.com/VasuBhog/Senior-Project/blob/master/Individual%20Capstone%20Assessment/ChaoYang_Zhu.pdf)
+* [Chunjie Pan](https://github.com/VasuBhog/Senior-Project/blob/master/Individual%20Capstone%20Assessment/Chunjie_Pan%20Self-Assessment.pdf)
 
-## Professional Biographies
-* [Vasu Bhog](Biographies/VasuBhog.md)
-* [ChaoYang Zhu](Biographies/ChaoYang_Zhu.md)
-* [Chunjie Pan](Biographies/Chunjie_Pan.md)
+## 6. Professional Biographies
+* [Vasu Bhog](https://github.com/VasuBhog/Senior-Project/blob/master/Biographies/VasuBhog.md)
+* [ChaoYang Zhu](https://github.com/VasuBhog/Senior-Project/blob/master/Biographies/ChaoYang_Zhu.md)
+* [Chunjie Pan](https://github.com/VasuBhog/Senior-Project/blob/master/Biographies/Chunjie_Pan.md)
 
-## Budget
+## 7. Budget
 * 
 
-## Appendix
+## 8. Appendix
