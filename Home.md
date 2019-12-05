@@ -1,5 +1,5 @@
 <p align="center">
-<br><br><br><br>
+<br><br>
 <b>Senior Design <br>
 Fall Report<br><br>
 Driver 2.0<br><br>
