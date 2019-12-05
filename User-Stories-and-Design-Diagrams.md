@@ -9,6 +9,10 @@
 # Design Diagrams
 * Diagram 1:
 ![Design Diagram 1](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram1.jpeg)
+* Diagram 2:
+![Design Diagram 2](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram2.jpeg)
+* Diagram 3:
+![Design Diagram 3](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram3.jpeg)
 
     
 # Design Description 
