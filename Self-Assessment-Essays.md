@@ -1,13 +1,13 @@
 # Vasu Bhog
 
 <object data="https://github.com/VasuBhog/Senior-Project/raw/master/Individual%20Capstone%20Assessment/Vasu_Bhog%20Self-Assessment.pdf" type="application/pdf" width="700px" height="700px">
-    <iframe src="https://github.com/VasuBhog/Senior-Project/raw/master/Individual%20Capstone%20Assessment/Vasu_Bhog%20Self-Assessment.pdf">
+    <embed src="https://github.com/VasuBhog/Senior-Project/raw/master/Individual%20Capstone%20Assessment/Vasu_Bhog%20Self-Assessment.pdf">
         <p>This browser does not support PDFs. Please download the PDF to view it: 
                 <a href="https://github.com/VasuBhog/Senior-Project/raw/master/Individual%20Capstone%20Assessment/Vasu_Bhog%20Self-Assessment.pdf">
                     Download PDF
                 </a>.
         </p>
-    </iframe >
+    </embed >
 </object>
 
 # ChaoYang Zhu
