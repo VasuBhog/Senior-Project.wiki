@@ -1,8 +1,8 @@
 # Vasu Bhog
 
-Vasu Bhog
-Senior Design #3
-9/15/2019
+Vasu Bhog<br />
+Senior Design #3<br />
+9/15/2019<br />
 
 Our project aims to answer the millions of crashes that still occur today due to distractions and
 dangerous objects while driving. As of today, there is research and companies that utilize
