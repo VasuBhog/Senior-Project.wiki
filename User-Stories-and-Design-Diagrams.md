@@ -7,6 +7,8 @@
 * As a device owner, I will be able to utilize the advanced modeling that detects driver swaying and fatigue, as well as road sign detection.
 
 # Design Diagrams
+* Diagram 1:
+![Design Diagram 1](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram1.jpeg)
 
     
 # Design Description 
