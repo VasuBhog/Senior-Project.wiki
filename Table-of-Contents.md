@@ -1,11 +1,3 @@
-[TEST](https://github.com/VasuBhog/Senior-Project/blob/master/README.md)
-
-
-
-
-
-
-==================
 ## Project Abstract
 ### Team Members
 * [Vasu Bhog](https://github.com/VasuBhog) - bhogvu@mail.uc.edu
