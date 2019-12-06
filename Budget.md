@@ -61,3 +61,17 @@ Date | Hours | Activity |
 11/12/2019 |2| Assignment 8 Due Presentation
 12/10/2019 | 4 | Assignment 9 Due final report |
 Total Hours | 46.5 |  
+
+
+### ChaoYang Zhu
+Date | Hours | Activity |
+| :---: |  :---: | :--- |
+
+
+## Total Team Billable Hours
+Team Member | Hours | Amount due at $75/hr |
+| :---: |  :---: | :--- |
+Vasu | 48.5 | $3,637.50 |
+Chunjie | 46.5 | $3,487.50 |
+ChaoYang Zhu | x | x |
+
