@@ -3,7 +3,7 @@
 * [Project Description](https://github.com/VasuBhog/Senior-Project/wiki/Project-Description)
 * [User Stories and Design Diagrams](https://github.com/VasuBhog/Senior-Project/wiki/User-Stories-and-Design-Diagrams)
 * [Project Tasks and Timeline](https://github.com/VasuBhog/Senior-Project/wiki/Project-Tasks-and-Timeline)
-* [PPT SlideShow](https://github.com/VasuBhog/Senior-Project/wiki/PPT-Slideshow)
+* [PPT SlideShow](https://github.com/VasuBhog/Senior-Project/wiki/PowerPoint-Presentation)
 * [Self-Assessment Essays](https://github.com/VasuBhog/Senior-Project/wiki/Self-Assessment-Essays)
 * [Professional Biographies](https://github.com/VasuBhog/Senior-Project/wiki/Professional-Biographies)
 * [Budget](https://github.com/VasuBhog/Senior-Project/wiki/Budget)
