@@ -27,7 +27,6 @@
 * [ChaoYang Zhu](https://github.com/VasuBhog/Senior-Project/blob/master/Biographies/ChaoYang_Zhu.md)
 * [Chunjie Pan](https://github.com/VasuBhog/Senior-Project/blob/master/Biographies/Chunjie_Pan.md)
 
-## 7. Budget
-* 
+## 7. [Budget](https://github.com/VasuBhog/Senior-Project/blob/master/budget.md)
 
 ## 8. Appendix
