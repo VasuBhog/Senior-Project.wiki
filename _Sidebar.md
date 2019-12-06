@@ -1,14 +1,15 @@
-<link href="Senior-Project.wiki/sidebar.css" rel="stylesheet"></link>
-
-<div class="sidebar">
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/">Home</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/Table-of-Contents">Table of Content</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/Project-Description">Project Description</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/User-Stories-and-Design-Diagrams">User Stories and Design Diagrams</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/Project-Tasks-and-Timeline">Project Tasks and Timeline</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/PowerPoint-Presentation">PowerPoint Presentation</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/Self-Assessment-Essays">Self-Assessment Essays</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/Professional-Biographies">Professional Biographies</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/Budget">Budget</a>
-    <a href="https://github.com/VasuBhog/Senior-Project/wiki/Appendix">Appendix</a>
-</div>
+* [<span style="font-family:times; position:fixed;color:red"> Project Description](https://github.com/VasuBhog/Senior-Project/wiki/Project-Description)
+* [User Stories and Design Diagrams](https://github.com/VasuBhog/Senior-Project/wiki/User-Stories-and-Design-Diagrams)
+* [Project Tasks and Timeline](https://github.com/VasuBhog/Senior-Project/wiki/Project-Tasks-and-Timeline)
+* [PPT SlideShow](https://github.com/VasuBhog/Senior-Project/wiki/PowerPoint-Presentation)
+* [PowerPoint Presentation](https://github.com/VasuBhog/Senior-Project/wiki/PowerPoint-Presentation)
+* [Self-Assessment Essays](https://github.com/VasuBhog/Senior-Project/wiki/Self-Assessment-Essays)
+* [Professional Biographies](https://github.com/VasuBhog/Senior-Project/wiki/Professional-Biographies)
+* [Budget](https://github.com/VasuBhog/Senior-Project/wiki/Budget)">Project Description</span>](https://github.com/VasuBhog/Senior-Project/wiki/Project-Description)
+* [User Stories and Design Diagrams](https://github.com/VasuBhog/Senior-Project/wiki/User-Stories-and-Design-Diagrams)
+* [Project Tasks and Timeline](https://github.com/VasuBhog/Senior-Project/wiki/Project-Tasks-and-Timeline)
+* [PPT SlideShow](https://github.com/VasuBhog/Senior-Project/wiki/PowerPoint-Presentation)
+* [PowerPoint Presentation](https://github.com/VasuBhog/Senior-Project/wiki/PowerPoint-Presentation)
+* [Self-Assessment Essays](https://github.com/VasuBhog/Senior-Project/wiki/Self-Assessment-Essays)
+* [Professional Biographies](https://github.com/VasuBhog/Senior-Project/wiki/Professional-Biographies)
+* [Budget](https://github.com/VasuBhog/Senior-Project/wiki/Budget)
