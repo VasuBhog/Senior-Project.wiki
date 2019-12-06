@@ -4,7 +4,7 @@
 
 ## 2. User Stories and Design Diagrams
 * [User Stories](https://github.com/VasuBhog/Senior-Project/blob/master/Design/User_Stories.md)
-* Design Diagrams
+* **Design Diagrams**
     * [Diagram 1](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram1.jpeg)
     * [Diagram 2](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram2.jpeg)
     * [Diagram 3](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram3.jpeg)
