@@ -1,6 +1,7 @@
 # Vasu Bhog
 
 ## Contact Information
+***
 #### Email Address: bhogvu@mail.uc.edu
 
 #### Phone: 937-414-2222
@@ -8,6 +9,9 @@
 #### Linkedin: [here](https://www.linkedin.com/in/vasubhog)
 
 ## Work Experience
+
+***
+
 ### MICROSOFT, Program Manager Intern
 #### May 2019 – August 2019
 
@@ -46,6 +50,9 @@
 
 
 ## Projects Sought
+
+***
+
 * Computer Vision with the use of Machine Learning and AI. Areas of interest: Healthcare, Accessibility, and Self-Driving Cars
 * AR/VR application and development
 * Artificial Intelligence Applications 
