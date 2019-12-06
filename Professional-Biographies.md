@@ -1,11 +1,11 @@
 # Vasu Bhog
 
 ## Contact Information
-Email Address: bhogvu@mail.uc.edu
+#### Email Address: bhogvu@mail.uc.edu
 
-Phone: 937-414-2222
+#### Phone: 937-414-2222
 
-Linkedin: [here](https://www.linkedin.com/in/vasubhog)
+#### Linkedin: [here](https://www.linkedin.com/in/vasubhog)
 
 ## Work Experience
 ### MICROSOFT, Program Manager Intern
