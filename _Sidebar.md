@@ -1,3 +1,5 @@
+<link href="Senior-Project.wiki/sidebar.css" rel="stylesheet"></link>
+
 <div class="sidebar">
     <a href="https://github.com/VasuBhog/Senior-Project/wiki/">Home</a>
     <a href="https://github.com/VasuBhog/Senior-Project/wiki/Table-of-Contents">Table of Content</a>
@@ -10,5 +12,3 @@
     <a href="https://github.com/VasuBhog/Senior-Project/wiki/Budget">Budget</a>
     <a href="https://github.com/VasuBhog/Senior-Project/wiki/Appendix">Appendix</a>
 </div>
-
-(setq markdown-css-paths '("Senior-Project.wiki/sidebar.css"))
