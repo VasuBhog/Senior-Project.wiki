@@ -15,7 +15,7 @@
 * [Timeline](https://github.com/VasuBhog/Senior-Project/blob/master/Timeline.md)
 * [Effort Matrix](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG)
 
-## 4. [PowerPoint Presentation](https://github.com/VasuBhog/Senior-Project/blob/master/Driver2.0_Powerpoint.pdf)
+## 4. [PPT Slideshow](https://github.com/VasuBhog/Senior-Project/blob/master/Driver2_0.pptx)
 
 ## 5. Self-Assessment Essays
 * [Vasu Bhog](https://github.com/VasuBhog/Senior-Project/blob/master/Individual%20Capstone%20Assessment/Vasu_Bhog%20Self-Assessment.pdf)
@@ -29,4 +29,4 @@
 
 ## 7. [Budget](https://github.com/VasuBhog/Senior-Project/blob/master/Budget.md)
 
-## 8. Appendix
+## 8. [Appendix](https://github.com/VasuBhog/Senior-Project/blob/master/appendix.md)
