@@ -13,8 +13,7 @@
 ## 3. Project Tasks and Timeline
 * [Task List](https://github.com/VasuBhog/Senior-Project/blob/master/Tasklist.md)
 * [Timeline](https://github.com/VasuBhog/Senior-Project/blob/master/Timeline.md)
-* Effort Matrix
-![Effort Percentages by Task](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG "Effort Percentages by Task")
+* [Effort Matrix](https://github.com/VasuBhog/Senior-Project/blob/master/Effort_Matrix.PNG)
 
 ## 4. [PPT Slideshow](https://github.com/VasuBhog/Senior-Project/blob/master/Driver2_0.pptx)
 
