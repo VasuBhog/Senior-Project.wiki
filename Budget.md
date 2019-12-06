@@ -1,5 +1,3 @@
-# Budget
-
 ### Expected Expenses
 | Item | Price
 | :---: |  :---: |
