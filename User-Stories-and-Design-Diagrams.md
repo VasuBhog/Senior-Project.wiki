@@ -14,16 +14,6 @@
 ### Diagram 3:
 ![Design Diagram 3](https://github.com/VasuBhog/Senior-Project/blob/master/Design/Diagram3.jpeg)
 
-### Diagram 1
-![](design_images\Diagram1.png)
-
-### Diagram 2
-![](design_images\Diagram2.png)
-
-### Diagram 3
-![](design_images\Diagram3.png)
-
-
 # Design Description 
 
 ### Diagram 1: 
