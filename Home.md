@@ -1,12 +1,8 @@
-<p align="center">
-<br><br>
 
-# Senior Design 
-### Capstone Project
-### Driver 2.0
-### Vasu Bhog<br>
-### ChaoYang Zhu<br>
-### Chunjie Pan<br>
-
-</p>
-<br><br>
+<div align="center">
+<h1> Senior Design Project</h1>
+<h1>  Driver 2.0 </h3>
+<h3>  Vasu Bhog </h3>
+<h3>  ChaoYang Zhu </h3>
+<h3> Chunjie Pan </h3>
+</div>
